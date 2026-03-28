@@ -154,9 +154,9 @@ void Probability_Matter_LBL(double s12sq, double s13sq, double s23sq, double del
 	double D21 = Dlambda21 * Lover4E;
 	double D32 = Dlambda32 * Lover4E;
 
-	double sinD21 = sin(D21);
-	double sinD31 = sin(D32 + D21);
-	double sinD32 = sin(D32);
+	double sinD21 = sinf(D21);
+	double sinD31 = sinf(D32 + D21);
+	double sinD32 = sinf(D32);
 
 	double triple_sin = sinD21 * sinD31 * sinD32;
 
@@ -246,9 +246,9 @@ void Probability_Vacuum_LBL(double s12sq, double s13sq, double s23sq, double del
 	double D21 = Dmsq21 * Lover4E;
 	double D31 = Dmsq31 * Lover4E;
 
-	double sinD21 = sin(D21);
-	double sinD31 = sin(D31);
-	double sinD32 = sin(D31-D21);
+	double sinD21 = sinf(D21);
+	double sinD31 = sinf(D31);
+	double sinD32 = sinf(D31-D21);
 
 	double triple_sin = sinD21 * sinD31 * sinD32;
 
